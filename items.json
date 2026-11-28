@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "catalog_version": "2026-11-28.4",
+  "catalog_version": "2026-11-28.5",
   "items": [
     {
       "id": "bone-dragon",
@@ -3418,8 +3418,8 @@
       "release_tag": "res-particle-zero-red-orb-v1.0",
       "file": {
         "asset_name": "zero-red-orb.zip",
-        "size": 1206,
-        "sha256": "3e684767136fa76b41c6d9f59f6ace018caf974dfcaeeeefa9302b124b2db688",
+        "size": 1239,
+        "sha256": "df8c80ee29b6839f2230b9c94a095afbdcb0311b231f12ab9db09cb7e310605f",
         "mime": "application/zip"
       },
       "preview": {
