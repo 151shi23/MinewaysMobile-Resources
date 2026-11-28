@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "catalog_version": "2026-11-28.1",
+  "catalog_version": "2026-11-28.2",
   "hot": [
     "空岛",
     "国风",
@@ -652,12 +652,6 @@
       "打火机",
       "火机",
       "lighter"
-    ],
-    "zero-knife": [
-      "刀子",
-      "短剑",
-      "刀",
-      "knife"
     ]
   }
 }
