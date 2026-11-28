@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "catalog_version": "2026-11-28.5",
+  "catalog_version": "2026-11-28.6",
   "items": [
     {
       "id": "bone-dragon",
@@ -3426,6 +3426,48 @@
         "cover": "https://github.com/151shi23/MinewaysMobile-Resources/releases/download/res-particle-zero-red-orb-v1.0/zero-red-orb.png",
         "gallery": [
           "https://github.com/151shi23/MinewaysMobile-Resources/releases/download/res-particle-zero-red-orb-v1.0/zero-red-orb.png"
+        ],
+        "kind": "images"
+      },
+      "reviewed_at": "2026-11-28"
+    },
+    {
+      "id": "goutoujunshi-skill",
+      "source": "official",
+      "type": "other",
+      "category": "cat-cross",
+      "subcategory": "cat-cross-skill",
+      "creator_id": "",
+      "title": "狗头军师",
+      "summary": "开源 AI 恋爱军师 Skill：先接住情绪再分清事实，覆盖心动、暧昧、追求、冲突、分手与复合；内置跨学科知识库、聊天记录分析、话术编排与经同意可撤销的长期关系档案。MIT 许可，完整署名与原许可声明保留在包内文件中。",
+      "author": "",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "license_url": "https://opensource.org/licenses/MIT",
+      "attribution": "",
+      "third_party": false,
+      "version": "1.0",
+      "updated_at": "2026-11-28",
+      "tags": [
+        "狗头军师",
+        "恋爱",
+        "关系分析",
+        "话术",
+        "AI Skill",
+        "Codex Skill",
+        "长期记忆"
+      ],
+      "release_tag": "res-skill-goutoujunshi-v1.0",
+      "file": {
+        "asset_name": "goutoujunshi-skill.zip",
+        "size": 1112351,
+        "sha256": "7895e30ce883336de52326d7f8eb2305af7daaf7614f474de8ab02dce67b5453",
+        "mime": "application/zip"
+      },
+      "preview": {
+        "cover": "https://github.com/151shi23/MinewaysMobile-Resources/releases/download/res-skill-goutoujunshi-v1.0/goutoujunshi-skill.png",
+        "gallery": [
+          "https://github.com/151shi23/MinewaysMobile-Resources/releases/download/res-skill-goutoujunshi-v1.0/goutoujunshi-skill.png"
         ],
         "kind": "images"
       },

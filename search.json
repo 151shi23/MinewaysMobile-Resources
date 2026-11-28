@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "catalog_version": "2026-11-28.5",
+  "catalog_version": "2026-11-28.6",
   "hot": [
     "空岛",
     "国风",
@@ -400,6 +400,14 @@
       "parent": "cat-bedrock-particle",
       "type": "other",
       "tag": "粒子效果"
+    },
+    {
+      "id": "cat-cross-skill",
+      "label": "AI Skill",
+      "level": "small",
+      "parent": "cat-cross",
+      "type": "all",
+      "tag": "Skill"
     }
   ],
   "synonyms": {
@@ -432,6 +440,12 @@
       "特效",
       "particle",
       "光球"
+    ],
+    "AI Skill": [
+      "技能",
+      "skill",
+      "智能体",
+      "agent"
     ]
   },
   "aliases": {
@@ -684,6 +698,13 @@
       "红球",
       "粒子",
       "particle"
+    ],
+    "goutoujunshi-skill": [
+      "狗头军师",
+      "恋爱军师",
+      "goutoujunshi",
+      "goutou",
+      "军师"
     ]
   }
 }

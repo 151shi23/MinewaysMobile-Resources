@@ -1,37 +1,37 @@
 {
   "schema": 2,
-  "catalog_version": "2026-11-28.5",
+  "catalog_version": "2026-11-28.6",
   "updated_at": "2026-11-28",
   "repo": "151shi23/MinewaysMobile-Resources",
   "release_model": "per_resource",
   "files": [
     {
       "name": "items.json",
-      "sha256": "48498d74ff965a952a21ffe6e7caa48b3c070ba90adcab5780d35f4e2e3ee1a7",
-      "count": 72
+      "sha256": "814cddf8bc34e68255e88fc007b96d14f168698b18909a71fe53c847bf2b7412",
+      "count": 73
     },
     {
       "name": "creators.json",
-      "sha256": "c14cf3a258c01d595a5743bc3972a0733af84626294a81c03e8affc7d2b0c161",
+      "sha256": "c453a40b35e0188a202fa99b3dc32673414749850305de71d857babeef3c6da8",
       "count": 4
     },
     {
       "name": "collections.json",
-      "sha256": "15fd5e9ae67c548ed24fc322ba6f844cb7698c96f53f8242ab30ed60f184b8e5",
+      "sha256": "053b55f4be14e53869b214fdc8cef1a662b51da99abaa9093714c1a8d2c6cd95",
       "count": 0
     },
     {
       "name": "featured.json",
-      "sha256": "f73520e1f03189653ad9497a67db20d300d480c05ff3f0b0433122005babf16b"
+      "sha256": "70ec5edaa8d91b3e40bb061b93fda574aff40fef1b862c9ad802ab2f66e4f92d"
     },
     {
       "name": "rankings.json",
-      "sha256": "c5a30299c24a6f2b14c300e11841e9b1b8a106a7a2bc9d751b1c58bbb1065e21",
+      "sha256": "ce6b5b7f753ff40ea125fa1ba12fb436022efcee7b65f900211921b2109f9876",
       "count": 1
     },
     {
       "name": "search.json",
-      "sha256": "e5fca841dab3e70d6e51783eefe91fec456872fb1537c59afe9a6e633ea8d37f"
+      "sha256": "2969b5495b3dc899a82cd1ce977f1c18892824c17315067f6f33ec359a5f2aac"
     }
   ]
 }
