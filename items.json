@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "catalog_version": "2026-11-28.3",
+  "catalog_version": "2026-11-28.4",
   "items": [
     {
       "id": "bone-dragon",
@@ -3385,6 +3385,47 @@
         "cover": "https://github.com/151shi23/MinewaysMobile-Resources/releases/download/res-model-zero-knife-v1.0/zero-knife.png",
         "gallery": [
           "https://github.com/151shi23/MinewaysMobile-Resources/releases/download/res-model-zero-knife-v1.0/zero-knife.png"
+        ],
+        "kind": "images"
+      },
+      "reviewed_at": "2026-11-28"
+    },
+    {
+      "id": "zero-red-orb",
+      "source": "official",
+      "type": "other",
+      "category": "cat-bedrock-particle",
+      "subcategory": "cat-bedrock-particle-fx",
+      "creator_id": "zero-jiling",
+      "title": "红色光球",
+      "summary": "ZERO寂零 制作的 Minecraft 基岩版粒子效果：球形发射器 + 加色混合材质，红白渐变持续发光光球，附带 16×16 贴图，可直接导入行为包使用。",
+      "author": "ZERO寂零",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_name": "CC BY-NC-SA 4.0 署名-非商业性使用-相同方式共享",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh",
+      "attribution": "作者：ZERO寂零 · 创作者主页：https://space.bilibili.com/3537107870026208 · CC BY-NC-SA 4.0 署名-非商业性使用-相同方式共享",
+      "third_party": false,
+      "version": "1.0",
+      "updated_at": "2026-11-28",
+      "tags": [
+        "红色光球",
+        "粒子效果",
+        "基岩粒子",
+        "光球",
+        "Minecraft",
+        "ZERO寂零"
+      ],
+      "release_tag": "res-particle-zero-red-orb-v1.0",
+      "file": {
+        "asset_name": "zero-red-orb.zip",
+        "size": 1206,
+        "sha256": "3e684767136fa76b41c6d9f59f6ace018caf974dfcaeeeefa9302b124b2db688",
+        "mime": "application/zip"
+      },
+      "preview": {
+        "cover": "https://github.com/151shi23/MinewaysMobile-Resources/releases/download/res-particle-zero-red-orb-v1.0/zero-red-orb.png",
+        "gallery": [
+          "https://github.com/151shi23/MinewaysMobile-Resources/releases/download/res-particle-zero-red-orb-v1.0/zero-red-orb.png"
         ],
         "kind": "images"
       },

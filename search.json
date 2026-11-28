@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "catalog_version": "2026-11-28.3",
+  "catalog_version": "2026-11-28.4",
   "hot": [
     "空岛",
     "国风",
@@ -386,6 +386,20 @@
       "parent": "cat-other",
       "type": "other",
       "tag": "杂项"
+    },
+    {
+      "id": "cat-bedrock-particle",
+      "label": "基岩粒子",
+      "level": "big",
+      "type": "other"
+    },
+    {
+      "id": "cat-bedrock-particle-fx",
+      "label": "粒子效果",
+      "level": "small",
+      "parent": "cat-bedrock-particle",
+      "type": "other",
+      "tag": "粒子效果"
     }
   ],
   "synonyms": {
@@ -412,6 +426,12 @@
       "道具",
       "prop",
       "物品模型"
+    ],
+    "粒子效果": [
+      "粒子",
+      "特效",
+      "particle",
+      "光球"
     ]
   },
   "aliases": {
@@ -658,6 +678,12 @@
       "短剑",
       "刀",
       "knife"
+    ],
+    "zero-red-orb": [
+      "红色光球",
+      "红球",
+      "粒子",
+      "particle"
     ]
   }
 }
