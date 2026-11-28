@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "catalog_version": "2026-11-28.6",
+  "catalog_version": "2026-11-28.7",
   "hot": [
     "空岛",
     "国风",
@@ -407,7 +407,7 @@
       "level": "small",
       "parent": "cat-cross",
       "type": "all",
-      "tag": "Skill"
+      "tag": ""
     }
   ],
   "synonyms": {

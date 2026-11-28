@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "catalog_version": "2026-11-28.6",
+  "catalog_version": "2026-11-28.7",
   "items": [
     {
       "id": "bone-dragon",
@@ -3455,7 +3455,8 @@
         "话术",
         "AI Skill",
         "Codex Skill",
-        "长期记忆"
+        "长期记忆",
+        "Skill"
       ],
       "release_tag": "res-skill-goutoujunshi-v1.0",
       "file": {
