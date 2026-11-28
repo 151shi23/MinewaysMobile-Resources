@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "catalog_version": "2026-11-28.2",
+  "catalog_version": "2026-11-28.3",
   "items": [
     {
       "id": "bone-dragon",
@@ -3331,6 +3331,60 @@
         "cover": "https://github.com/151shi23/MinewaysMobile-Resources/releases/download/res-model-zero-lighter-v1.0/zero-lighter.png",
         "gallery": [
           "https://github.com/151shi23/MinewaysMobile-Resources/releases/download/res-model-zero-lighter-v1.0/zero-lighter.png"
+        ],
+        "kind": "images"
+      },
+      "reviewed_at": "2026-11-28"
+    },
+    {
+      "id": "zero-knife",
+      "source": "official",
+      "type": "model",
+      "category": "cat-bedrock-model",
+      "subcategory": "cat-bedrock-model-prop",
+      "creator_id": "zero-jiling",
+      "title": "刀子",
+      "summary": "ZERO寂零 制作的 Blockbench 刀子（短剑）武器模型：128×128 贴图、低面数，可直接导入 Blockbench 继续编辑或用于道具展示。",
+      "author": "ZERO寂零",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_name": "CC BY-NC-SA 4.0 署名-非商业性使用-相同方式共享",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh",
+      "attribution": "作者：ZERO寂零 · 创作者主页：https://space.bilibili.com/3537107870026208 · CC BY-NC-SA 4.0 署名-非商业性使用-相同方式共享",
+      "third_party": false,
+      "version": "1.0",
+      "updated_at": "2026-11-28",
+      "tags": [
+        "刀子",
+        "短剑",
+        "武器模型",
+        "道具模型",
+        "Blockbench",
+        "ZERO寂零"
+      ],
+      "model": {
+        "protocol": "CC-BY-NC-SA-4.0",
+        "protocol_name": "CC BY-NC-SA 4.0 署名-非商业性使用-相同方式共享",
+        "protocol_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh",
+        "allow_commercial": false,
+        "allow_modify": true,
+        "require_credit": true,
+        "credit": "ZERO寂零",
+        "usage": "原作者 ZERO寂零 入驻上传。禁止商业使用；转载/二创请署名「刀子 · ZERO寂零」并以相同协议（CC BY-NC-SA 4.0）共享。",
+        "format": "bbmodel",
+        "software": "Blockbench",
+        "animations": 0
+      },
+      "release_tag": "res-model-zero-knife-v1.0",
+      "file": {
+        "asset_name": "zero-knife.bbmodel",
+        "size": 6408,
+        "sha256": "e8b2fba160711ef29c14c5868602a6c20e774e20c05312252bde019229d67fb3",
+        "mime": "application/json"
+      },
+      "preview": {
+        "cover": "https://github.com/151shi23/MinewaysMobile-Resources/releases/download/res-model-zero-knife-v1.0/zero-knife.png",
+        "gallery": [
+          "https://github.com/151shi23/MinewaysMobile-Resources/releases/download/res-model-zero-knife-v1.0/zero-knife.png"
         ],
         "kind": "images"
       },
