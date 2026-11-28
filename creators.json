@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "catalog_version": "2026-11-19.7",
+  "catalog_version": "2026-11-28.1",
   "creators": [
     {
       "id": "dzy",
@@ -26,6 +26,17 @@
       "links": {
         "homepage": "https://space.bilibili.com/1185375719",
         "bilibili": "https://space.bilibili.com/1185375719"
+      },
+      "official": false
+    },
+    {
+      "id": "zero-jiling",
+      "name": "ZERO寂零",
+      "bio": "Minecraft 模型 / 场景作者，B 站创作者",
+      "homepage": "https://space.bilibili.com/3537107870026208",
+      "links": {
+        "homepage": "https://space.bilibili.com/3537107870026208",
+        "bilibili": "https://space.bilibili.com/3537107870026208"
       },
       "official": false
     }

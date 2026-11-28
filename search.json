@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "catalog_version": "2026-11-19.7",
+  "catalog_version": "2026-11-28.1",
   "hot": [
     "空岛",
     "国风",
@@ -248,6 +248,14 @@
       "tag": "动画"
     },
     {
+      "id": "cat-bedrock-model-prop",
+      "label": "道具模型",
+      "level": "small",
+      "parent": "cat-bedrock-model",
+      "type": "model",
+      "tag": "道具模型"
+    },
+    {
       "id": "cat-bedrock-texture",
       "label": "基岩材质",
       "level": "big",
@@ -399,6 +407,11 @@
       "mod",
       "forge",
       "fabric"
+    ],
+    "道具模型": [
+      "道具",
+      "prop",
+      "物品模型"
     ]
   },
   "aliases": {
@@ -628,6 +641,23 @@
     ],
     "tc-map-60": [
       "钓鱼的好地方"
+    ],
+    "zero-street": [
+      "街头",
+      "街区",
+      "场景",
+      "Street"
+    ],
+    "zero-lighter": [
+      "打火机",
+      "火机",
+      "lighter"
+    ],
+    "zero-knife": [
+      "刀子",
+      "短剑",
+      "刀",
+      "knife"
     ]
   }
 }
