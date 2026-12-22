@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "catalog_version": "2026-12-22.1",
+  "catalog_version": "2026-12-22.2",
   "items": [
     {
       "id": "bone-dragon",
@@ -3482,14 +3482,14 @@
       "subcategory": "cat-other-misc",
       "creator_id": "",
       "title": "微信主题",
-      "summary": "WeUI 2.6 风格的微信主题插件：把任务中心、消息中心、插件中心、存储中心替换为微信风格页面；浅色 / 深色两套主题包，新春节庆深浅底都适配。资源广场下载后自动安装并启用主题。",
-      "author": "AshenFlame Foundry",
+      "summary": "WeUI 2.6 风格的微信主题插件（作者 popmin114514）：把任务中心、消息中心、插件中心、存储中心替换为微信风格页面；浅色 / 深色两套主题包，新春节庆深浅底都适配。资源广场下载后自动安装并启用主题。",
+      "author": "popmin114514",
       "license": "MIT",
       "license_name": "MIT License",
       "license_url": "https://opensource.org/licenses/MIT",
       "attribution": "界面素材来自 WeUI 2.6.26 与 weui-miniprogram 1.3.1（MIT）",
       "third_party": true,
-      "version": "5.0.1",
+      "version": "5.0.2",
       "updated_at": "2026-12-22",
       "tags": [
         "微信主题",
@@ -3499,15 +3499,15 @@
         "plugin",
         "auto-theme"
       ],
-      "release_tag": "res-theme-wechat-v5.0.1",
+      "release_tag": "res-theme-wechat-v5.0.2",
       "file": {
-        "asset_name": "wechat-theme-5.0.1.zip",
-        "size": 223298,
-        "sha256": "d0f8de789011fb3f6d5f687ab390ec366cf3f052f07077aa03018060f044daaf",
+        "asset_name": "wechat-theme-5.0.2.zip",
+        "size": 223305,
+        "sha256": "23e04b829b060d5f8a4b923f637254a796d2dba07273d849e87adab76a6ea0b5",
         "mime": "application/zip"
       },
       "preview": {
-        "cover": "https://github.com/151shi23/MinewaysMobile-Resources/releases/download/res-theme-wechat-v5.0.1/wechat-theme-preview.png",
+        "cover": "https://github.com/151shi23/MinewaysMobile-Resources/releases/download/res-theme-wechat-v5.0.2/wechat-theme-preview.png",
         "kind": "images"
       },
       "reviewed_at": "2026-12-22"
