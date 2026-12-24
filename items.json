@@ -3489,7 +3489,7 @@
       "license_url": "https://opensource.org/licenses/MIT",
       "attribution": "界面素材来自 WeUI 2.6.26 与 weui-miniprogram 1.3.1（MIT）",
       "third_party": true,
-      "version": "5.6.1",
+      "version": "5.6.2",
       "updated_at": "2026-12-24",
       "tags": [
         "微信主题",
@@ -3499,15 +3499,15 @@
         "plugin",
         "auto-theme"
       ],
-      "release_tag": "res-theme-wechat-v5.6.1",
+      "release_tag": "res-theme-wechat-v5.6.2",
       "file": {
-        "asset_name": "wechat-theme-5.6.1.zip",
-        "size": 342649,
-        "sha256": "abb5c42a675b7c3ab5475d612da7f2c847b512d0285c6810f59cad38f31f8f07",
+        "asset_name": "wechat-theme-5.6.2.zip",
+        "size": 355310,
+        "sha256": "a1b3f7d3310efc2ad643119173e4eac74140d3f3a4b7f22b67095dc40d4dd6f0",
         "mime": "application/zip"
       },
       "preview": {
-        "cover": "https://github.com/151shi23/MinewaysMobile-Resources/releases/download/res-theme-wechat-v5.6.1/wechat-theme-preview.png",
+        "cover": "https://github.com/151shi23/MinewaysMobile-Resources/releases/download/res-theme-wechat-v5.6.2/wechat-theme-preview.png",
         "kind": "images"
       },
       "reviewed_at": "2026-12-24"
