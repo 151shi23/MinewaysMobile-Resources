@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "catalog_version": "2026-12-24.1",
+  "catalog_version": "2026-12-24.2",
   "items": [
     {
       "id": "bone-dragon",
@@ -3482,14 +3482,14 @@
       "subcategory": "cat-other-misc",
       "creator_id": "",
       "title": "微信主题",
-      "summary": "WeUI 2.6 风格的微信主题插件（作者 popmin114514）：首页、底栏与五个页签全量微信化，并以原生 Java View 接管任务中心、消息中心、插件中心、存储中心及 15 个本地功能页；浅色 / 深色主题包，新春节庆深浅底均适配。资源广场下载后自动安装并启用主题。",
+      "summary": "WeUI 2.6 风格的微信主题插件（作者 popmin114514）：首页、底栏与五个页签全量微信化，并以原生 Java View 整页接管任务/消息/插件/存储四中心及动作捕捉、GIF 工具、360 全景视频、棱镜玩机、bb 模型转 OBJ、界面与主题、YSM 模型解密、AI 动画助手、AstrBot 机器人、安全守护、剪辑标识清除、像素地图存档共 30 个界面；浅色 / 深色主题包，新春节庆深浅底均适配。资源广场下载后自动安装并启用主题。",
       "author": "popmin114514",
       "license": "MIT",
       "license_name": "MIT License",
       "license_url": "https://opensource.org/licenses/MIT",
       "attribution": "界面素材来自 WeUI 2.6.26 与 weui-miniprogram 1.3.1（MIT）",
       "third_party": true,
-      "version": "5.3.2",
+      "version": "5.6.0",
       "updated_at": "2026-12-24",
       "tags": [
         "微信主题",
@@ -3499,15 +3499,15 @@
         "plugin",
         "auto-theme"
       ],
-      "release_tag": "res-theme-wechat-v5.3.2",
+      "release_tag": "res-theme-wechat-v5.6.0",
       "file": {
-        "asset_name": "wechat-theme-5.3.2.zip",
-        "size": 311628,
-        "sha256": "613aed21c3cc27dc1ee200c2a67513266f678f4427c984897fafc8a440dc4173",
+        "asset_name": "wechat-theme-5.6.0.zip",
+        "size": 342644,
+        "sha256": "68fdbb7772778a80418c7348522b840455bc6634f48036aaf1d4fa11559396b9",
         "mime": "application/zip"
       },
       "preview": {
-        "cover": "https://github.com/151shi23/MinewaysMobile-Resources/releases/download/res-theme-wechat-v5.3.2/wechat-theme-preview.png",
+        "cover": "https://github.com/151shi23/MinewaysMobile-Resources/releases/download/res-theme-wechat-v5.6.0/wechat-theme-preview.png",
         "kind": "images"
       },
       "reviewed_at": "2026-12-24"
